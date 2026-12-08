@@ -53,8 +53,6 @@ export default function Home(){
   ];
 
 
-
-
     return(
 
         <>
@@ -420,10 +418,10 @@ export default function Home(){
                       src="https://www.instagram.com/gordinmotosmultimarcas/embed/?cr=1&v=12&wp=934&rd=https%3A%2F%2Fwww.gordinmotos.com.br&rp=%2F"
                       title="Instagram Gordin Motos Multimarcas"
                       className="block w-full min-h-[500px] sm:min-h-[650px] lg:min-h-[844px] border-0"
-                      allowTransparency={true}
+                     
                       allowFullScreen
                       loading="lazy"
-                      scrolling="no"
+                      
                     />
                   </div>
                 </div>

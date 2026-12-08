@@ -154,8 +154,8 @@ export default function Footer() {
             <h3 className="mb-3 text-lg font-bold">Marcas:</h3>
 
             <div className="flex flex-wrap w-full gap-2">
-              {brands.map((marca:Marcas)=>(
-                <p className="text-sm uppercase">{marca.descricao}</p>
+              {brands.map((marca:Marcas, index: number)=>(
+                <p key={index} className="text-sm uppercase">{marca.descricao}</p>
               ))}
             </div>
           </section>

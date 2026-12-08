@@ -103,9 +103,6 @@ export default function Assessment() {
   
   };
 
-
-  console.log("formulario",form, clienteId)
-
   return (
     <>
       <main className="relative flex min-h-screen w-full flex-col gap-8 py-8 mt-24">

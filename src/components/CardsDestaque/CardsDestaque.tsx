@@ -41,8 +41,6 @@ export function CardsDestaque({moto}: {moto: Veiculos}){
       setBtnFavoritos(getFavoritos().includes(moto.public_id))
     },[toggleFavorito])
 
-    console.log(moto)
-
     return(
         <div className='
         flex flex-col w-full h-full min-h-[calc(100vh-175px)]

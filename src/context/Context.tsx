@@ -66,7 +66,7 @@ export function ContextProvider({ children }: Props) {
 
   const loadData = async ()=>{
       
-      await Promise.all(
+      await Promise.allSettled(
   
         listDatas.map(async (data)=>{
 
