@@ -30,8 +30,6 @@ export function PrivateRoute() {
     });
 }, []);
 
-console.log(status)
-
   if (status === "loading") return <ModalLoading aberto={status === "loading" ? true : false} mensagem="Carredando informaçoes"/>;
   if (status === "invalid") return <Navigate to="/" replace />;
 

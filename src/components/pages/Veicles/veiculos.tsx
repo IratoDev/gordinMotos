@@ -71,9 +71,6 @@ export default function VeiculosPage() {
     }
 
   }
-
-  console.log("lista de veiculos", vehicle)
-
   
   return (
     <>

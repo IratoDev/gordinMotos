@@ -52,7 +52,6 @@ const indicadoresVazio: Indicadores = {
 };
 
 // Converte o que a API devolve para { nome, valor }.
-// AJUSTE os nomes dos campos conforme o seu back-end.
 function paraRanking(lista: any): ItemRanking[] {
   if (!Array.isArray(lista)) return [];
   return lista.map((item) => ({

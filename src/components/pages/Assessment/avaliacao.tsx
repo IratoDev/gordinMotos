@@ -19,8 +19,6 @@ export default function AvaliacoesPage() {
   const pendentes = assessment.filter((a: Assessment) => !a.aprovada);
   const aprovadas = assessment.filter((a: Assessment) => a.aprovada === true);
 
-  console.log("avaliação", pendentes, aprovadas, assessment)
-
   const listaFiltrada =
     filtro === 'pendentes' ? pendentes : filtro === 'aprovadas' ? aprovadas : assessment;
 
